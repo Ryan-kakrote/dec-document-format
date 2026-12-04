@@ -1,0 +1,4 @@
+interface:
+  display_name: "东方电气正式文档排版"
+  short_description: "按东方电气风电运维个人版式排版 Word，并核对内容与分页"
+  default_prompt: "使用 $dec-document-format 为这份 Word 文档排版并核对内容。"

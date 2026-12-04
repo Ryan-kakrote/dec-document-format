@@ -1,0 +1,229 @@
+{
+  "page_mm": {
+    "width": 210,
+    "height": 297,
+    "top": 37,
+    "bottom": 35,
+    "left": 28,
+    "right": 26,
+    "header": 15,
+    "footer": 25
+  },
+  "styles": {
+    "title": {
+      "font": "方正小标宋简体",
+      "size": 22,
+      "line": 35,
+      "before": 0,
+      "after": 32,
+      "align": "center",
+      "indent": 0,
+      "keep_next": true,
+      "bold": false
+    },
+    "body": {
+      "font": "仿宋_GB2312",
+      "size": 16,
+      "line": 32,
+      "align": "both",
+      "indent": 2,
+      "before": 0
+    },
+    "h1": {
+      "font": "黑体",
+      "size": 16,
+      "line": 32,
+      "before": 0,
+      "align": "left",
+      "indent": 2,
+      "keep_next": true,
+      "bold": false,
+      "outline": 0
+    },
+    "h2": {
+      "font": "楷体",
+      "size": 16,
+      "line": 32,
+      "align": "left",
+      "indent": 2,
+      "keep_next": true,
+      "bold": false,
+      "outline": 1,
+      "before": 0
+    },
+    "h3": {
+      "font": "仿宋_GB2312",
+      "size": 16,
+      "line": 32,
+      "align": "left",
+      "indent": 2,
+      "keep_next": true,
+      "bold": false,
+      "outline": 2,
+      "before": 0
+    },
+    "h4": {
+      "font": "仿宋_GB2312",
+      "size": 16,
+      "line": 32,
+      "align": "left",
+      "indent": 2,
+      "keep_next": true,
+      "bold": false,
+      "outline": 3,
+      "before": 0
+    },
+    "recipient": {
+      "font": "仿宋_GB2312",
+      "size": 16,
+      "line": 32,
+      "align": "left",
+      "indent": 0,
+      "before": 0
+    },
+    "meta": {
+      "font": "仿宋_GB2312",
+      "size": 16,
+      "line": 32,
+      "align": "left",
+      "indent": 0,
+      "before": 0
+    },
+    "signature": {
+      "font": "仿宋_GB2312",
+      "size": 16,
+      "line": 32,
+      "align": "right",
+      "indent": 0,
+      "right_indent": 2,
+      "keep_next": true,
+      "before": 0
+    },
+    "date": {
+      "font": "仿宋_GB2312",
+      "size": 16,
+      "line": 32,
+      "align": "right",
+      "indent": 0,
+      "right_indent": 4,
+      "before": 0
+    },
+    "table_caption": {
+      "font": "仿宋_GB2312",
+      "size": 14,
+      "line": 22,
+      "before": 8,
+      "after": 3,
+      "align": "center",
+      "indent": 0,
+      "keep_next": true,
+      "bold": false
+    },
+    "figure": {
+      "font": "仿宋_GB2312",
+      "size": 14,
+      "line": 18,
+      "before": 8,
+      "align": "center",
+      "indent": 0,
+      "expand": true
+    },
+    "figure_caption": {
+      "font": "仿宋_GB2312",
+      "size": 14,
+      "line": 22,
+      "after": 6,
+      "align": "center",
+      "indent": 0,
+      "bold": false
+    },
+    "cell_header": {
+      "font": "黑体",
+      "size": 14,
+      "line": 20,
+      "align": "center",
+      "indent": 0,
+      "expand": true,
+      "bold": false
+    },
+    "cell": {
+      "font": "仿宋_GB2312",
+      "size": 14,
+      "line": 20,
+      "align": "center",
+      "indent": 0,
+      "expand": true
+    },
+    "meta_label": {
+      "font": "黑体",
+      "size": 16,
+      "line": 32,
+      "align": "left",
+      "indent": 0,
+      "before": 0,
+      "bold": false
+    },
+    "attachment": {
+      "font": "仿宋_GB2312",
+      "size": 16,
+      "line": 32,
+      "align": "both",
+      "indent": 2,
+      "before": 32
+    },
+    "attachment_label": {
+      "font": "黑体",
+      "size": 16,
+      "line": 32,
+      "before": 0,
+      "align": "left",
+      "indent": 0,
+      "keep_next": true,
+      "bold": false,
+      "outline": 0,
+      "page_break": true
+    }
+  },
+  "table": {
+    "border_eighths_pt": 4,
+    "padding_h_mm": 2,
+    "padding_v_mm": 1.2,
+    "review_column_mm": 12
+  },
+  "figure": {
+    "width_limit_mm": 145,
+    "height_limit_mm": 150
+  },
+  "footer": {
+    "distance_mm": 25,
+    "font": "宋体",
+    "size_pt": 14,
+    "edge_chars": 1
+  },
+  "document_types": {
+    "technical": {
+      "template": "07-报告.docx"
+    },
+    "report": {
+      "line_pt": 30,
+      "template": "07-报告.docx"
+    },
+    "request": {
+      "line_pt": 30,
+      "template": "06-请示.docx"
+    },
+    "letter": {
+      "page_mm": {
+        "top": 30,
+        "bottom": 26
+      },
+      "template": "08-函.docx"
+    },
+    "notice": {
+      "template": "09-通知.docx"
+    },
+    "minutes": {
+      "template": "10-会议纪要.docx"
+    }
+  }
+}
